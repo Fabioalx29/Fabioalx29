@@ -149,7 +149,7 @@ A mobile application developed during my Systems Development program, simulating
 ### 🏛️ Architecture 3D
 
 <a href="https://fabioalx29.github.io/Architecture-3D/">
-<img src="./architecture.jpg" width="100%" alt="Architecture 3D project preview" />
+<img src="./arq.jpg" width="100%" alt="Architecture 3D project preview" />
 </a>
 
 **Architecture Studio Website**
