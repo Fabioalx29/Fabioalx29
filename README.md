@@ -146,6 +146,20 @@ A mobile application developed during my Systems Development program, simulating
 </td>
 <td width="50%" valign="top">
 
+### 🏛️ Architecture 3D
+
+<a href="https://fabioalx29.github.io/Architecture-3D/">
+<img src="./architecture.jpg" width="100%" alt="Architecture 3D project preview" />
+</a>
+
+**Architecture Studio Website**
+
+An editorial architecture studio website featuring houses, towers and public buildings, with photography at the center of the experience, smooth image reveals, page transitions and multilingual content in Portuguese, English and Japanese.
+
+**Stack:** React · TypeScript · Vite · Tailwind CSS · Motion · i18next
+
+<a href="https://fabioalx29.github.io/Architecture-3D/">Live Demo →</a>
+
 </td>
 </tr>
 </table>
