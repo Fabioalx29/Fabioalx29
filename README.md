@@ -188,13 +188,13 @@ An editorial architecture studio website featuring houses, towers and public bui
 
 ## 📚 Currently Improving
 
-- React and TypeScript
-- API integration and data handling
-- Responsive design and accessibility
-- Reusable components and component architecture
-- React Native and mobile development
-- Clean and maintainable code
-
+- Advanced React and TypeScript concepts
+- Component architecture and reusable patterns
+- API integration and asynchronous data handling
+- Web performance and accessibility
+- Responsive design and UI development
+- React Native and mobile interfaces
+  
 ---
 
 ## ⚡ Developer Activity
@@ -223,11 +223,11 @@ An editorial architecture studio website featuring houses, towers and public bui
 
 ## 🎯 My Focus
 
-Building digital experiences that combine:
+Creating meaningful digital experiences through:
 
-**Good Design** · **Responsive Interfaces** · **Reusable Components** · **Performance** · **Code Quality**
+**Thoughtful Design** · **Clean Code** · **Responsive Interfaces** · **Performance**
 
-I believe every project is an opportunity to learn, improve and build something better.
+Always learning, building and improving.
 
 ---
 
