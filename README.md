@@ -1,68 +1,31 @@
+<!-- CUSTOM DEVELOPER HEADER -->
+<div align="center">
+  <img
+    width="100%"
+    src="https://raw.githubusercontent.com/Fabioalx29/Fabioalx29/main/header.svg"
+    alt="Fabio Alexsander - Front-End Developer"
+  />
+</div>
 
+<div align="center">
 
-<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#05070D"/>
-      <stop offset="0.65" stop-color="#080E1A"/>
-      <stop offset="1" stop-color="#0C1424"/>
-    </linearGradient>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+interfaces+one+detail+at+a+time;React+%7C+TypeScript+%7C+Tailwind+CSS;Focused+on+creating+better+web+experiences" />
 
-    <linearGradient id="accent" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#152A49" stop-opacity="0"/>
-      <stop offset="1" stop-color="#244D80" stop-opacity="0.55"/>
-    </linearGradient>
+<br><br>
 
-    <linearGradient id="line" x1="0" y1="0" x2="700" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#60A5FA"/>
-      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
-    </linearGradient>
+<a href="https://www.linkedin.com/in/fabio-alexsander-811b90358">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
-      <path d="M38 0H0V38" stroke="#7DA6D8" stroke-opacity="0.055" stroke-width="1"/>
-    </pattern>
+<a href="https://fabioalx29.github.io/portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="35"/>
-    </filter>
-  </defs>
+<a href="mailto:fabioalexsander290990@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-  <rect width="1200" height="300" fill="url(#bg)"/>
-  <rect width="1200" height="300" fill="url(#grid)"/>
-
-  <ellipse cx="1030" cy="40" rx="250" ry="180" fill="#17345F" fill-opacity="0.18" filter="url(#glow)"/>
-  <path d="M750 300L1200 65V300H750Z" fill="url(#accent)"/>
-
-  <path d="M0 0H1200V300H0Z" stroke="#23334B" stroke-opacity="0.4"/>
-
-  <rect x="65" y="65" width="4" height="40" rx="2" fill="#60A5FA"/>
-
-  <text x="88" y="91" fill="#8FA9CA" font-family="monospace" font-size="13" letter-spacing="4">HELLO, I'M</text>
-
-  <text x="65" y="157" fill="#F1F5F9" font-family="Arial, sans-serif" font-size="49" font-weight="700">Fabio Alexsander</text>
-
-  <text x="67" y="195" fill="#75A9F5" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">FRONT-END DEVELOPER</text>
-
-  <text x="67" y="231" fill="#A8B6CB" font-family="Arial, sans-serif" font-size="15">React / TypeScript / JavaScript / Tailwind CSS</text>
-
-  <rect x="65" y="264" width="165" height="3" rx="1.5" fill="#477FC4"/>
-  <rect x="238" y="264" width="70" height="3" rx="1.5" fill="#477FC4" fill-opacity="0.25"/>
-
-  <rect x="805" y="57" width="315" height="174" rx="13" fill="#080D18" fill-opacity="0.94" stroke="#263B5B" stroke-width="1.2"/>
-
-  <path d="M805 91H1120" stroke="#263B5B" stroke-width="1"/>
-
-  <circle cx="828" cy="75" r="4" fill="#64748B"/>
-  <circle cx="843" cy="75" r="4" fill="#477FC4"/>
-  <circle cx="858" cy="75" r="4" fill="#94A3B8"/>
-
-  <text x="831" y="123" fill="#75A9F5" font-family="monospace" font-size="14">const developer = {</text>
-  <text x="851" y="151" fill="#C0CAD9" font-family="monospace" font-size="13">name: "Fabio",</text>
-  <text x="851" y="178" fill="#C0CAD9" font-family="monospace" font-size="13">focus: "Front-End",</text>
-  <text x="831" y="205" fill="#75A9F5" font-family="monospace" font-size="14">};</text>
-
-  <text x="1115" y="274" text-anchor="end" fill="#64748B" fill-opacity="0.7" font-family="monospace" font-size="9" letter-spacing="2">PORTFOLIO / 2026</text>
-</svg>
+</div>
 
 ---
 
@@ -230,7 +193,7 @@ An editorial architecture studio website featuring houses, towers and public bui
 - Web performance and accessibility
 - Responsive design and UI development
 - React Native and mobile interfaces
-  
+
 ---
 
 ## ⚡ Developer Activity
