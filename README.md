@@ -37,7 +37,7 @@
 
 I'm a **Front-End Developer in training** passionate about building modern, responsive and user-friendly web interfaces.
 
-I'm currently pursuing a **Technical Program in Systems Development at Proz Educação**, with expected completion in **December 2026**.
+I completed my Technical Program in Systems Development at Proz Educação in December 2026.
 
 My experience includes building projects with **React, TypeScript, JavaScript, Tailwind CSS and APIs**, as well as exploring mobile development with React Native and Expo.
 
