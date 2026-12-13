@@ -216,11 +216,10 @@ An editorial architecture studio website featuring houses, towers and public bui
 
 ---
 
+
 ## 🎯 My Focus
 
-Creating meaningful digital experiences through:
-
-**Thoughtful Design** · **Clean Code** · **Responsive Interfaces** · **Performance**
+Creating meaningful digital experiences through thoughtful design, clean code and responsive interfaces.
 
 Always learning, building and improving.
 
@@ -228,16 +227,16 @@ Always learning, building and improving.
 
 ## 🤝 Let's Connect
 
-<div align="center">
-
-<a href="https://www.linkedin.com/in/fabio-alexsander-811b90358">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:fabioalexsander290990@gmail.com">
-<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-334155?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://fabioalx29.github.io/portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-Explore%20My%20Work-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
+<div align="left">
+  <a href="https://www.linkedin.com/in/fabio-alexsander-811b90358">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" height="25" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Fabioalx29">
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" height="25" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://fabioalx29.github.io/portfolio/">
+    <img src="https://cdn.simpleicons.org/googlechrome/4285F4" height="25" />
+  </a>
+</div>
