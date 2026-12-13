@@ -1,3 +1,4 @@
+
 <!-- CUSTOM DEVELOPER HEADER -->
 <div align="center">
   <img
@@ -9,23 +10,24 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+interfaces+one+detail+at+a+time;React+%7C+TypeScript+%7C+Tailwind+CSS;Focused+on+creating+better+web+experiences" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+interfaces+one+detail+at+a+time;React+%7C+TypeScript+%7C+Tailwind+CSS;Focused+on+creating+better+web+experiences" />
 
-<br><br>
+  <br><br>
 
-<a href="https://www.linkedin.com/in/fabio-alexsander-811b90358">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://fabioalx29.github.io/portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-
-<a href="mailto:fabioalexsander290990@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+  <a href="https://www.linkedin.com/in/fabio-alexsander-811b90358">
+    <img src="https://img.icons8.com/color/48/linkedin.png" height="36" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://fabioalx29.github.io/portfolio/">
+    <img src="https://cdn.simpleicons.org/googlechrome/4285F4" height="36" alt="Portfolio"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:fabioalexsander290990@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" height="36" alt="Email"/>
+  </a>
 
 </div>
+
 
 ---
 
