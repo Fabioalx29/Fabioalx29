@@ -202,27 +202,17 @@ An editorial architecture studio website featuring houses, towers and public bui
 
 ---
 
-## ⚡ Developer Activity
+## ⚡ GitHub Overview
 
 <div align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fabioalx29&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" />
 
-<img width="100%" src="https://ghchart.rshah.org/2563eb/Fabioalx29" alt="GitHub Contributions" />
-
-<br><br>
-
-<img src="https://img.shields.io/github/followers/Fabioalx29?style=for-the-badge&logo=github&label=FOLLOWERS&color=2563EB&labelColor=0D1117" />
-
-<img src="https://img.shields.io/github/stars/Fabioalx29?style=for-the-badge&logo=github&label=TOTAL%20STARS&color=2563EB&labelColor=0D1117" />
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=react,typescript,javascript,tailwind,vite,git" />
-
-<br><br>
-
-<sub>BUILDING DIGITAL EXPERIENCES · ONE COMMIT AT A TIME</sub>
-
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fabioalx29&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
 </div>
+
+<p align="center">
+  <sub>BUILDING DIGITAL EXPERIENCES · ONE COMMIT AT A TIME</sub>
+</p>
 
 ---
 
