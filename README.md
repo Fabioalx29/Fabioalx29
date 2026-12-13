@@ -227,16 +227,17 @@ Always learning, building and improving.
 
 <h3>🤝 Let's Connect</h3>
 
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/fabio-alexsander-811b90358">
-    <img src="https://img.icons8.com/color/48/linkedin.png" height="32" alt="LinkedIn">
+    <img src="https://img.icons8.com/color/48/linkedin.png" height="34" alt="LinkedIn">
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/Fabioalx29">
-    <img src="https://cdn.simpleicons.org/github/FFFFFF" height="32" alt="GitHub">
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" height="34" alt="GitHub">
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://fabioalx29.github.io/portfolio/">
-    <img src="https://cdn.simpleicons.org/googlechrome/4285F4" height="32" alt="Portfolio">
+    <img src="https://cdn.simpleicons.org/googlechrome/4285F4" height="34" alt="Portfolio">
   </a>
 </p>
+
