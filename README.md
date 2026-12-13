@@ -12,7 +12,7 @@
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+interfaces+one+detail+at+a+time;React+%7C+TypeScript+%7C+Tailwind+CSS;Focused+on+creating+better+web+experiences" />
 
-  <br><br>
+  <br>
 
   <a href="https://www.linkedin.com/in/fabio-alexsander-811b90358">
     <img src="https://img.icons8.com/color/48/linkedin.png" height="36" alt="LinkedIn"/>
