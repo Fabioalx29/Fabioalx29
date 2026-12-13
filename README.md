@@ -35,7 +35,7 @@
 
 <img align="right" width="190" src="https://raw.githubusercontent.com/Fabioalx29/Fabioalx29/main/foto-perfil.jpg.jpeg" alt="Fabio Alexsander" />
 
-I'm a **Front-End Developer in training** passionate about building modern, responsive and user-friendly web interfaces.
+I'm a Front-End Developer passionate about building modern, responsive and user-friendly web interfaces.
 
 I completed my Technical Program in Systems Development at Proz Educação in December 2026.
 
