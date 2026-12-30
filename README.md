@@ -204,12 +204,21 @@ An editorial architecture studio website featuring houses, towers and public bui
 
 ---
 
+
 ## ⚡ GitHub Overview
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fabioalx29&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img
+    width="49%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Fabioalx29&theme=github_dark"
+    alt="GitHub Statistics"
+  />
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fabioalx29&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+  <img
+    width="49%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Fabioalx29&theme=github_dark"
+    alt="Most Used Languages"
+  />
 </div>
 
 <p align="center">
